@@ -22,11 +22,31 @@ coverage/
 # Local development tools
 .vscode/
 .idea/
-.claude/
-.github/modernize/
 .classpath
 .project
 .settings/
 *.iml
 .DS_Store
 Thumbs.db
+
+# Local AI tools and generated run logs
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.codex/
+AGENTS.local.md
+.cursor/
+.cursorrules
+.windsurf/
+.windsurfrules
+.cline/
+.clinerules
+.continue/
+.gemini/
+GEMINI.md
+.aider.conf.yml
+.aider.chat.history.md
+.aider.input.history
+.aider.tags.cache*/
+.github/copilot-instructions.md
+.github/modernize/
