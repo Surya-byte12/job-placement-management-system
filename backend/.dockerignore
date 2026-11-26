@@ -1,0 +1,14 @@
+.git
+.env
+.env.*
+target
+node_modules
+build
+dist
+coverage
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks

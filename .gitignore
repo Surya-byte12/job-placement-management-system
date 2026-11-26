@@ -1,0 +1,32 @@
+# Dependencies and generated output
+target/
+node_modules/
+build/
+dist/
+coverage/
+*.class
+*.log
+*.pid
+*.hprof
+
+# Private configuration and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Local development tools
+.vscode/
+.idea/
+.claude/
+.github/modernize/
+.classpath
+.project
+.settings/
+*.iml
+.DS_Store
+Thumbs.db
